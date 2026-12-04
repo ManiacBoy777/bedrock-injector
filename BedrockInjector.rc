@@ -1,0 +1,25 @@
+// Embedded BedrockLauncher style assets (extracted from the
+// BedrockLauncher repo on Ryan's PC - its own images and fonts).
+#define IDR_BTN_NORMAL   101
+#define IDR_BTN_OVER     102
+#define IDR_BTN_PRESSED  103
+#define IDR_BTN_FOCUS    104
+#define IDR_LOGO         105
+#define IDR_BG           106
+#define IDR_FONT_MCTEN   107
+#define IDR_FONT_NOTO    108
+#define IDR_FONT_NOTO_SB 109
+#define IDR_ICON         110
+#define IDI_APPICON      201
+
+IDR_BTN_NORMAL   RCDATA "assets\\btn_normal.png"
+IDR_BTN_OVER     RCDATA "assets\\btn_over.png"
+IDR_BTN_PRESSED  RCDATA "assets\\btn_pressed.png"
+IDR_BTN_FOCUS    RCDATA "assets\\btn_focus.png"
+IDR_LOGO         RCDATA "assets\\logo.png"
+IDR_BG           RCDATA "assets\\bg.jpg"
+IDR_FONT_MCTEN   RCDATA "assets\\MinecraftTen.ttf"
+IDR_FONT_NOTO    RCDATA "assets\\NotoSans-Regular.ttf"
+IDR_FONT_NOTO_SB RCDATA "assets\\NotoSans-SemiBold.ttf"
+IDR_ICON         RCDATA "assets\\Bedrock.png"
+IDI_APPICON      ICON "assets\\app.ico"

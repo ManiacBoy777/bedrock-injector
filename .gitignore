@@ -1,0 +1,14 @@
+# Build output
+build/
+*.exe
+*.old
+
+# Build bookkeeping
+*.log
+*.done
+style_search.txt
+
+# Visual Studio
+.vs/
+*.user
+*.suo
