@@ -37,5 +37,3 @@ cmake --build build --config Release
 ```
 
 Output: `build\Release\BedrockInjector.exe`. `build_injector.ps1` does the same and copies the exe next to the sources; `make_shortcut.ps1` creates a desktop shortcut.
-
-.*
