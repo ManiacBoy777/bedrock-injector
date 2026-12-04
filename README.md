@@ -5,8 +5,7 @@
 <h1 align="center">Bedrock Injector</h1>
 
 <p align="center">
-  A tiny, self-contained DLL injector for Minecraft Bedrock Edition,<br>
-  styled after the Bedrock Launcher.
+  A tiny, self-contained DLL injector for Minecraft Bedrock Edition<br>
 </p>
 
 ---
